@@ -1,0 +1,37 @@
+{
+  "patches_total": 182313,
+  "patches_fair": 105514,
+  "share_wrong": 0.2316,
+  "frames": 300,
+  "features": [
+    "log_depth",
+    "depth_variation",
+    "depth_edges",
+    "brightness",
+    "contrast",
+    "texture",
+    "row"
+  ],
+  "mean_over_held_out_recordings": {
+    "simple rule (farther = wronger)": {
+      "auc": 0.6374,
+      "average_precision": 0.4009,
+      "recordings_where_auc_beats_rule": 0
+    },
+    "logistic regression": {
+      "auc": 0.7071,
+      "average_precision": 0.4965,
+      "recordings_where_auc_beats_rule": 5
+    },
+    "gradient boosting": {
+      "auc": 0.8285,
+      "average_precision": 0.5868,
+      "recordings_where_auc_beats_rule": 5
+    },
+    "gradient boosting, no row": {
+      "auc": 0.7482,
+      "average_precision": 0.465,
+      "recordings_where_auc_beats_rule": 5
+    }
+  }
+}

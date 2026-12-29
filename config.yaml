@@ -1,0 +1,20 @@
+# SecondOpinion settings. Every limit used by the code lives here.
+
+patch: 40                 # patch size in pixels (40 x 40)
+min_points: 6             # fewer LiDAR points than this in a patch -> "unknown"
+disagree_limit: 0.15      # camera vs LiDAR difference above 15% -> "trust LiDAR"
+scatter_limit: 0.02       # LiDAR scatter above this -> "slow down"
+water_fraction: 0.5       # more than half of the patch's pixels are WATER -> "avoid"
+
+scale_fix:
+  max_depth: 25.0         # only use LiDAR points closer than this (m)
+  min_points: 50          # fewer FIRM/GROUND points than this -> skip the frame
+
+distance_bins: [0, 10, 20, 30, .inf]
+distance_names: ["0-10 m", "10-20 m", "20-30 m", "30+ m"]
+
+depth_model: depth-anything/Depth-Anything-V2-Metric-Outdoor-Small-hf
+
+frames_per_recording: 5   # Milestone 2: start with 5, then up to 60
+
+example_dir: external/rellis/utils/example

@@ -1,0 +1,25 @@
+{
+  "frame": "example/000104",
+  "depth_model": "depth-anything/Depth-Anything-V2-Metric-Outdoor-Small-hf",
+  "points_in_image": 7599,
+  "nearest_m": 4.457,
+  "farthest_m": 49.392,
+  "scale_fix": 0.888,
+  "median_diff_pct_before_scale": 14.16,
+  "median_diff_pct_after_scale": 6.13,
+  "scatter_auc_plants_vs_firm_ground": 0.8821,
+  "patches_per_decision": {
+    "unknown": 638,
+    "trust both": 199,
+    "trust LiDAR": 71,
+    "slow down": 285,
+    "avoid (water)": 247
+  },
+  "settings": {
+    "patch": 40,
+    "min_points": 6,
+    "disagree_limit": 0.15,
+    "scatter_limit": 0.02,
+    "water_fraction": 0.5
+  }
+}

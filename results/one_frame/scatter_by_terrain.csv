@@ -1,0 +1,8 @@
+terrain,patches,median_scatter
+puddle,165,0.0033
+mud,12,0.0035
+grass,176,0.0066
+person,21,0.0102
+fence,1,0.0145
+bush,177,0.0403
+tree,168,0.0839

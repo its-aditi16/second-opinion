@@ -1,0 +1,21 @@
+held_out,method,patches,share_wrong,auc,average_precision
+00000,simple rule (farther = wronger),18446,0.1166,0.7168,0.3031
+00000,logistic regression,18446,0.1166,0.7563,0.3441
+00000,gradient boosting,18446,0.1166,0.787,0.3674
+00000,"gradient boosting, no row",18446,0.1166,0.7208,0.2903
+00001,simple rule (farther = wronger),22137,0.2286,0.6075,0.39
+00001,logistic regression,22137,0.2286,0.6969,0.5327
+00001,gradient boosting,22137,0.2286,0.872,0.6699
+00001,"gradient boosting, no row",22137,0.2286,0.8053,0.5302
+00002,simple rule (farther = wronger),19408,0.2467,0.6768,0.5022
+00002,logistic regression,19408,0.2467,0.7239,0.5157
+00002,gradient boosting,19408,0.2467,0.8336,0.5993
+00002,"gradient boosting, no row",19408,0.2467,0.737,0.495
+00003,simple rule (farther = wronger),22757,0.2163,0.6092,0.3544
+00003,logistic regression,22757,0.2163,0.7021,0.515
+00003,gradient boosting,22757,0.2163,0.8376,0.5974
+00003,"gradient boosting, no row",22757,0.2163,0.7731,0.4721
+00004,simple rule (farther = wronger),22766,0.3301,0.5767,0.4549
+00004,logistic regression,22766,0.3301,0.6565,0.5751
+00004,gradient boosting,22766,0.3301,0.8121,0.7002
+00004,"gradient boosting, no row",22766,0.3301,0.7048,0.5373

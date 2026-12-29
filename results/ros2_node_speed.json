@@ -1,0 +1,12 @@
+{
+  "frames_processed": 12,
+  "frames_in_average": 11,
+  "device": "CPU",
+  "torch_threads": 6,
+  "mean_total_s": 3.833,
+  "mean_depth_s": 3.452,
+  "mean_projection_s": 0.016,
+  "mean_trust_s": 0.365,
+  "frames_per_second": 0.261,
+  "mean_image_scan_gap_ms": 24.2
+}

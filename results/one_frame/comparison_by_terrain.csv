@@ -1,0 +1,10 @@
+terrain,points,median_diff_m,median_diff_pct_before_scale,median_diff_pct,lidar_fair_judge
+bush,1819,1.437,12.309,15.092,False
+fence,10,7.944,21.917,30.664,True
+grass,1862,0.318,11.689,3.895,True
+mud,112,0.555,7.739,4.805,True
+object,1,21.104,52.454,57.78,True
+person,209,0.487,17.134,4.757,True
+puddle,1854,0.133,13.695,2.02,False
+sky,8,7.276,34.73,34.969,True
+tree,1724,10.257,42.42,48.844,False

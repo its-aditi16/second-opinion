@@ -1,0 +1,5 @@
+distance,points,median_diff_m,median_diff_pct_before_scale,median_diff_pct
+0-10 m,3680,0.165,12.636,2.462
+10-20 m,2628,2.491,14.414,17.936
+20-30 m,1218,11.391,43.422,49.761
+30+ m,73,13.371,32.051,39.663

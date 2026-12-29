@@ -1,0 +1,13 @@
+# Dataset and downloads: RELLIS-3D is CC BY-NC-SA, never commit it
+data/
+external/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Notebook checkpoints
+.ipynb_checkpoints/

@@ -1,0 +1,43 @@
+{
+  "frames_listed": 300,
+  "frames_used": 300,
+  "frames_skipped": 0,
+  "recordings": 5,
+  "frames_used_per_recording": {
+    "00000": 60,
+    "00001": 60,
+    "00002": 60,
+    "00003": 60,
+    "00004": 60
+  },
+  "depth_model": "depth-anything/Depth-Anything-V2-Metric-Outdoor-Small-hf",
+  "median_scale_fix": 0.8033,
+  "scale_fix_per_recording": {
+    "00000": 0.8277,
+    "00001": 0.7836,
+    "00002": 0.7909,
+    "00003": 0.7826,
+    "00004": 0.8792
+  },
+  "scatter_auc_all": 0.8852,
+  "scatter_auc_per_recording": {
+    "00000": 0.9028,
+    "00001": 0.9006,
+    "00002": 0.8099,
+    "00003": 0.8987,
+    "00004": 0.8877
+  },
+  "no_labels_version": {
+    "median_scale_ratio_to_labelled": 1.0042,
+    "frames_with_scale_within_5pct": 0.97,
+    "median_share_same_decision": 0.9923,
+    "worst_share_same_decision": 0.5714
+  },
+  "settings": {
+    "patch": 40,
+    "min_points": 6,
+    "disagree_limit": 0.15,
+    "scatter_limit": 0.02,
+    "water_fraction": 0.5
+  }
+}

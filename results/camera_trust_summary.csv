@@ -1,0 +1,5 @@
+method,auc,average_precision,recordings_where_auc_beats_rule
+simple rule (farther = wronger),0.6374,0.4009,0
+logistic regression,0.7071,0.4965,5
+gradient boosting,0.8285,0.5868,5
+"gradient boosting, no row",0.7482,0.465,5

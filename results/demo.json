@@ -1,0 +1,7 @@
+{
+  "bag": "example_synced.bag",
+  "frames": 300,
+  "fps": 5.0,
+  "video_seconds": 60.0,
+  "median_processing_s_per_frame": 6.51
+}
